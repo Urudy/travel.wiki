@@ -6,7 +6,7 @@
 2. GPO
 3. 사랑의 절벽
 
-## 1. [투몬비치]()
+## 1. [투몬비치](https://github.com/Urudy/travel/wiki/%ED%88%AC%EB%AA%AC%EB%B9%84%EC%B9%98)
 
 * 괌의 대표적인 비치로 흰색의 산호 모래와 비취빛 바다를 볼 수 있다.
 
